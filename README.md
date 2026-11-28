@@ -1,22 +1,19 @@
-# keerthanan19.github.io — personal portfolio website
+# keerthanan19.github.io — Outforge portfolio (v2)
 
-## Publish on GitHub Pages (5 minutes, free)
-1. Log in to GitHub as **keerthanan19**.
-2. Create a new **public** repository named exactly: `keerthanan19.github.io`
-3. Click **Add file → Upload files**, drag in: `index.html`, `photo.jpg`, `resume.pdf`, `portfolio.pdf`, `README.md` → **Commit changes**.
-4. Go to **Settings → Pages**. Under "Build and deployment", Source = **Deploy from a branch**, Branch = **main** / **(root)** → Save.
-5. Wait 1–2 minutes, then open **https://keerthanan19.github.io**
+## Publish (replace the old files)
+1. GitHub → repository `keerthanan19.github.io` → **Add file → Upload files**.
+2. Drag in everything from this folder: `index.html`, `photo.jpg`, `resume.pdf`, `portfolio.pdf`, `assets/` (3 images), `README.md` → **Commit changes**.
+3. Settings → Pages → Deploy from branch → main / (root). Live at https://keerthanan19.github.io in 1–2 minutes.
 
-## Update later
-Edit `index.html` on GitHub (pencil icon) or upload a new version — the site updates automatically.
-- Upwork and Freelancer.com links are already added (section "Hire me on").
-- Add Fiverr: find the FIVERR comment in index.html, replace YOUR_FIVERR_USERNAME, and remove the `<!--` and `-->` marks.
-- Replace `resume.pdf` / `portfolio.pdf` when you update them (keep the same file names).
+## What's new in v2
+- Outforge branding (navy + sky blue) matching your portfolio covers; light/dark toggle (remembers choice)
+- Live availability badge, animated hero, count-up stats, scroll reveals, reading-progress bar
+- Work gallery (SwiftFix, Retail POS, shopsMobile) + three case studies with diagrams
+- Packages with prices (from $100 / $400 / $30 per hour) and your Fiverr profile link (n_keeth)
+- FAQ, 6-step process, SEO + social-share tags, structured data, accessibility, print styles, respects reduced-motion
 
-## Contact features
-- Project inquiry form: visitors fill it in and send it to you via WhatsApp (+94 74 077 5737) or email (kee19n@gmail.com). No server or sign-up needed.
-- Floating WhatsApp button (bottom right) opens a chat with a ready-made greeting.
-- To change the number, search index.html for 94740775737 and replace every occurrence (format: country code + number, no + or spaces).
-
-## Custom domain (optional, later)
-Buy a domain (e.g. from Namecheap/Cloudflare), then Settings → Pages → Custom domain, and add the DNS records GitHub shows. Tick **Enforce HTTPS**.
+## Edit later
+- Prices: search for `from $` in index.html. Rate matches your Upwork rate ($30/hr).
+- Phone/WhatsApp: search `94740775737` and replace every occurrence.
+- Add a real Fiverr gig link: replace `https://www.fiverr.com/n_keeth` with the gig URL.
+- Replace `resume.pdf` / `portfolio.pdf` keeping the same file names.
